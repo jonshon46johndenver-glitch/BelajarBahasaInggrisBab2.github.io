@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bab 2 - Basic Vocabulary Random People</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,Arial;background:#fff7ed;color:#1e293b}
+.top{background:linear-gradient(135deg,#f97316,#ec4899,#8b5cf6);color:#fff;padding:22px 16px;text-align:center;position:sticky;top:0;z-index:10}
+.top h1{margin:0;font-size:26px}.wrap{max-width:920px;margin:auto;padding:14px}
+.hero{background:#fff;border-radius:22px;padding:20px;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.08);border:2px solid #fed7aa}
+.hero .chars{font-size:42px}
+.card{background:#fff;border-radius:22px;padding:18px;margin:14px 0;box-shadow:0 6px 20px rgba(0,0,0,.06);border:1px solid #ffedd5}
+.card h2{color:#ea580c;margin:0 0 8px}
+.illus{background:linear-gradient(135deg,#fef9c3,#ffe4e6);border-radius:18px;padding:14px;text-align:center;font-size:44px;margin:10px 0}
+.chat{display:flex;gap:10px;margin:10px 0;align-items:flex-start}.chat.right{flex-direction:row-reverse}
+.avatar{font-size:36px;background:#fff;border-radius:50%;width:58px;height:58px;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 10px rgba(0,0,0,.1);flex-shrink:0}
+.bubble{background:#f1f5f9;padding:12px 14px;border-radius:18px;border-bottom-left-radius:4px;max-width:82%}
+.chat.right .bubble{background:#dbeafe;border-bottom-right-radius:4px;border-bottom-left-radius:18px}
+.name{font-size:11px;font-weight:800;color:#ea580c}
+.tip{background:#fffbeb;border:1px solid #fde68a;border-radius:14px;padding:12px;margin:10px 0}
+table{width:100%;border-collapse:collapse;margin:10px 0;font-size:14px}th,td{border:1px solid #e2e8f0;padding:8px;text-align:left}th{background:#f97316;color:#fff}
+button{border:none;padding:10px 16px;border-radius:99px;font-weight:800;cursor:pointer}
+.btn-orange{background:#f97316;color:#fff}.btn-blue{background:#2563eb;color:#fff}.btn-pink{background:#ec4899;color:#fff}
+.listen{background:#0ea5e9;color:#fff;padding:6px 12px;font-size:13px}
+.vocab{display:grid;grid-template-columns:1fr 1fr;gap:8px}.vocab div{background:#fff7ed;border:1px solid #fed7aa;padding:12px;border-radius:14px;text-align:center}.vocab div span{font-size:28px;display:block}
+.quiz{background:#fef3c7;padding:16px;border-radius:16px;margin-top:12px}.q-opt{display:block;width:100%;text-align:left;background:#fff;border:1px solid #e2e8f0;margin:6px 0;padding:12px;border-radius:12px}
+.nav{display:flex;justify-content:space-between;gap:10px;margin:16px 0;flex-wrap:wrap}
+.scene{background:#fff;border:2px dashed #f97316;border-radius:16px;padding:14px;text-align:center;margin:10px 0}.scene .big{font-size:55px}
+</style>
+</head>
+<body>
+<div class="top"><h1>💬 BAB 2: Basic Vocabulary</h1><p>Setiap Contoh = Orang Baru & Random! 🎲</p></div>
+<div class="wrap">
+<div class="hero"><div class="chars">👩🏻‍🦰 🧑🏿‍🦱 👵🏽 👦🏻 👩🏾‍🦱 🧔🏻‍♂️ 👱‍♀️ 🧑🏻‍🦳</div><h2>Bab 2 - Tiap Cerita Orangnya Beda!</h2><p>Biar nggak bosen, tiap sub-bab ada orang baru yang random. Ada Sari, Dimas, Sarah, Kevin, Maya, Joko, Lina, dan masih banyak lagi!</p><button class="btn-orange" onclick="speak('Welcome to chapter two! Every story has a new random person!')">🔊 Dengarkan Pembuka</button></div>
+
+<!-- 2.1 -->
+<div class="card"><h2>2.1 Family - Keluarga Sari 👨‍👩‍👧</h2>
+<div class="illus">👨🏻‍🦰 👩🏻 👧🏻 👶🏻</div>
+<p>Ini keluarga <b>Sari</b>, beda dari Bab 1. Ayah = father, Ibu = mother, Anak = child, Kakak = older sister.</p>
+<div class="chat"><div class="avatar">👧🏻</div><div class="bubble"><div class="name">SARI • 12 TAHUN</div><b>This is my father. He is a doctor. This is my mother. She is a teacher.</b><br><i>Ini ayahku. Dia dokter. Ini ibuku. Dia guru.</i> <button class="listen" onclick="speak('This is my father. He is a doctor. This is my mother. She is a teacher.')">🔊</button></div></div>
+<div class="chat right"><div class="avatar">👩🏻</div><div class="bubble"><div class="name">IBU SARI</div><b>And this is my grandmother. She lives with us.</b><br><i>Dan ini nenekku. Dia tinggal bersama kami.</i> <button class="listen" onclick="speak('And this is my grandmother. She lives with us.')">🔊</button></div></div>
+<table><tr><th>English</th><th>Artinya</th><th>Contoh Orang</th></tr><tr><td>father / dad</td><td>ayah</td><td>Ayah Sari</td></tr><tr><td>mother / mom</td><td>ibu</td><td>Ibu Sari</td></tr><tr><td>grandmother</td><td>nenek</td><td>Nenek Sari</td></tr><tr><td>cousin</td><td>sepupu</td><td>Sepupu Sari</td></tr></table>
+</div>
+
+<!-- 2.2 -->
+<div class="card"><h2>2.2 People - Teman Baru Dimas 🧑‍🤝‍🧑</h2>
+<div class="illus">🧑🏾‍🦱 🤝 👩🏽‍🦱</div>
+<p>Kenalan sama <b>Dimas</b>, anak baru pindahan dari Surabaya. Dia ketemu teman baru di sekolah.</p>
+<div class="chat"><div class="avatar">🧑🏾‍🦱</div><div class="bubble"><div class="name">DIMAS • ANAK BARU</div><b>Hi! I am Dimas. I am new here. Are you my classmate?</b><br><i>Hai! Saya Dimas. Saya baru di sini. Apakah kamu teman sekelasku?</i> <button class="listen" onclick="speak('Hi! I am Dimas. I am new here. Are you my classmate?')">🔊</button></div></div>
+<div class="chat right"><div class="avatar">👩🏽‍🦱</div><div class="bubble"><div class="name">MAYA • TEMAN KELAS</div><b>Yes! I am Maya. Welcome! This is my best friend, Lina.</b><br><i>Iya! Saya Maya. Selamat datang! Ini sahabatku, Lina.</i> <button class="listen" onclick="speak('Yes! I am Maya. Welcome! This is my best friend, Lina.')">🔊</button></div></div>
+<div class="vocab"><div><span>🧑‍🤝‍🧑</span><b>friend</b><br>teman</div><div><span>👩‍🏫</span><b>teacher</b><br>guru</div><div><span>👨‍💼</span><b>boss</b><br>bos</div><div><span>👤</span><b>stranger</b><br>orang asing</div></div>
+</div>
+
+<!-- 2.3 -->
+<div class="card"><h2>2.3 Body Parts - Sarah Sakit Kepala 🤕</h2>
+<div class="illus">🤒 🧑🏼‍🦰 🩺</div>
+<p><b>Sarah</b>, cewek dari Bandung, lagi sakit kepala karena begadang main HP.</p>
+<div class="scene"><div class="big">🤕 🛏️ 💊</div><b>Sarah di kasur, kepalanya pusing</b></div>
+<div class="chat"><div class="avatar">🧑🏼‍🦰</div><div class="bubble"><div class="name">SARAH • 15 TAHUN</div><b>Doctor, my head hurts. My eyes hurt too. I have a headache.</b><br><i>Dokter, kepala saya sakit. Mata saya sakit juga. Saya sakit kepala.</i> <button class="listen" onclick="speak('Doctor, my head hurts. I have a headache.')">🔊</button></div></div>
+<div class="chat right"><div class="avatar">👨🏻‍⚕️</div><div class="bubble"><div class="name">DOKTER ADI</div><b>You need to rest. Don't play on your phone too much.</b><br><i>Kamu perlu istirahat. Jangan main HP kebanyakan.</i> <button class="listen" onclick="speak('You need to rest.')">🔊</button></div></div>
+<div class="vocab"><div><span>👀</span><b>eye</b> - mata</div><div><span>👃</span><b>nose</b> - hidung</div><div><span>👄</span><b>mouth</b> - mulut</div><div><span>🦶</span><b>foot / feet</b> - kaki</div></div>
+<div class="tip">⚠️ <b>Jebakan:</b> Tooth = 1 gigi, Teeth = banyak gigi. Foot = 1 kaki, Feet = 2 kaki.</div>
+</div>
+
+<!-- 2.4 -->
+<div class="card"><h2>2.4 Animals - Kevin & Kucingnya 🐱</h2>
+<div class="illus">🧑🏻‍🦳 🐱 🐶</div>
+<p><b>Kevin</b>, cowok pecinta hewan dari Jakarta, punya kucing dan anjing yang lucu banget.</p>
+<div class="chat"><div class="avatar">🧑🏻</div><div class="bubble"><div class="name">KEVIN • PECINTA HEWAN</div><b>I have a cat named Mochi and a dog named Milo. They are so cute!</b><br><i>Saya punya kucing bernama Mochi dan anjing bernama Milo. Mereka lucu banget!</i> <button class="listen" onclick="speak('I have a cat named Mochi and a dog named Milo.')">🔊</button></div></div>
+<div class="scene"><div class="big">🐱 💤 🐶 🎾</div><b>Mochi tidur, Milo main bola</b></div>
+<div class="vocab"><div><span>🐱</span><b>cat</b> - kucing</div><div><span>🐶</span><b>dog</b> - anjing</div><div><span>🐘</span><b>elephant</b> - gajah</div><div><span>🐒</span><b>monkey</b> - monyet</div></div>
+</div>
+
+<!-- 2.5 -->
+<div class="card"><h2>2.5 Food & Drinks - Ibu Ani Masak 🍳</h2>
+<div class="illus">👩🏾‍🍳 🍚 🥚 🍜</div>
+<p><b>Ibu Ani</b>, ibu rumah tangga dari Yogyakarta, lagi masak sarapan buat anaknya.</p>
+<div class="chat"><div class="avatar">👩🏾‍🍳</div><div class="bubble"><div class="name">IBU ANI • 40 TAHUN</div><b>Today I cook fried rice, egg, and soup for breakfast. Do you want tea or coffee?</b><br><i>Hari ini saya masak nasi goreng, telur, dan sop untuk sarapan. Mau teh atau kopi?</i> <button class="listen" onclick="speak('Today I cook fried rice, egg, and soup for breakfast.')">🔊</button></div></div>
+<div class="chat right"><div class="avatar">👦🏻</div><div class="bubble"><div class="name">ANAKNYA • RIZKI</div><b>I want fried rice and milk, Mom! Thank you!</b><br><i>Saya mau nasi goreng dan susu, Bu! Makasih!</i> <button class="listen" onclick="speak('I want fried rice and milk, Mom!')">🔊</button></div></div>
+</div>
+
+<!-- 2.6 -->
+<div class="card"><h2>2.6 Clothes - Lina Belanja Baju 👗</h2>
+<div class="illus">👩🏻‍🦱 🛍️ 👗 👟</div>
+<p><b>Lina</b>, cewek fashionable dari Medan, lagi belanja baju baru di mall sama temannya.</p>
+<div class="chat"><div class="avatar">👩🏻‍🦱</div><div class="bubble"><div class="name">LINA</div><b>I want to buy a white shirt and blue jeans. How much is this dress?</b><br><i>Saya mau beli kemeja putih dan jeans biru. Berapa harga gaun ini?</i> <button class="listen" onclick="speak('I want to buy a white shirt and blue jeans.')">🔊</button></div></div>
+<div class="vocab"><div><span>👕</span><b>shirt</b> - kemeja</div><div><span>👖</span><b>jeans</b> - jeans</div><div><span>👗</span><b>dress</b> - gaun</div><div><span>👟</span><b>shoes</b> - sepatu</div></div>
+</div>
+
+<!-- 2.7 -->
+<div class="card"><h2>2.7 Daily Activities - Pak Joko Bangun Pagi ⏰</h2>
+<div class="illus">👨🏻‍🦰 ⏰ 🚿 🍳</div>
+<p><b>Pak Joko</b>, bapak-bapak dari Semarang, rutinitasnya disiplin banget.</p>
+<div class="chat"><div class="avatar">👨🏻‍🦰</div><div class="bubble"><div class="name">PAK JOKO • 45 TAHUN</div><b>I wake up at 5 AM. I take a shower, brush my teeth, and have breakfast.</b><br><i>Saya bangun jam 5 pagi. Saya mandi, sikat gigi, dan sarapan.</i> <button class="listen" onclick="speak('I wake up at 5 AM. I take a shower and have breakfast.')">🔊</button></div></div>
+<div class="scene"><div class="big">⏰ 5:00 ➡️ 🚿 ➡️ 🪥 ➡️ 🍳 ➡️ 💼</div><b>Rutinitas Pak Joko</b></div>
+</div>
+
+<!-- 2.8 -->
+<div class="card"><h2>2.8 Hobbies - Putri Suka Melukis 🎨</h2>
+<div class="illus">👩🏾‍🎨 🎨 🖌️ 🖼️</div>
+<p><b>Putri</b>, cewek dari Bali, hobinya melukis pemandangan pantai.</p>
+<div class="chat"><div class="avatar">👩🏾‍🎨</div><div class="bubble"><div class="name">PUTRI • PELUKIS</div><b>I like painting. I love drawing beaches and sunsets. What about you?</b><br><i>Saya suka melukis. Saya suka menggambar pantai dan matahari terbenam. Kamu?</i> <button class="listen" onclick="speak('I like painting. I love drawing beaches and sunsets.')">🔊</button></div></div>
+<div class="vocab"><div><span>🎨</span><b>painting</b> - melukis</div><div><span>🏊</span><b>swimming</b> - berenang</div><div><span>📚</span><b>reading</b> - membaca</div><div><span>🎮</span><b>gaming</b> - main game</div></div>
+</div>
+
+<!-- QUIZ -->
+<div class="card"><h2>🎯 KUIS BAB 2 - Orang Random Edition!</h2>
+<div class="quiz"><p><b>1. Siapa yang punya kucing Mochi?</b></p><button class="q-opt" onclick="q1(this,1)">Kevin</button><button class="q-opt" onclick="q1(this,0)">Sarah</button><button class="q-opt" onclick="q1(this,0)">Pak Joko</button><p id="r1"></p></div>
+<div class="quiz"><p><b>2. "I have a headache" artinya...</b></p><button class="q-opt" onclick="q2(this,0)">Saya sakit perut</button><button class="q-opt" onclick="q2(this,1)">Saya sakit kepala</button><button class="q-opt" onclick="q2(this,0)">Saya sakit gigi</button><p id="r2"></p></div>
+<div class="quiz"><p><b>3. Lina mau beli apa?</b></p><button class="q-opt" onclick="q3(this,1)">White shirt & blue jeans</button><button class="q-opt" onclick="q3(this,0)">Kucing</button><button class="q-opt" onclick="q3(this,0)">Nasi goreng</button><p id="r3"></p></div>
+</div>
+
+<div class="nav"><a href="index.html"><button class="btn-blue">← Bab 1</button></a><button class="btn-pink" onclick="alert('Selamat! Bab 2 selesai!')">Tandai Selesai ✓</button></div>
+<div style="text-align:center;color:#94a3b8;padding:16px;font-size:13px">Bab 2 • Setiap cerita orangnya random 🎲 • Zero to Mastery</div>
+</div>
+<script>
+function speak(t){speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=.9;speechSynthesis.speak(u)}
+function q1(el,b){el.style.background=b?'#dcfce7':'#fee2e2';document.getElementById('r1').innerText=b?'✅ Benar! Kevin yang punya Mochi!':'❌ Coba lagi!'}
+function q2(el,b){el.style.background=b?'#dcfce7':'#fee2e2';document.getElementById('r2').innerText=b?'✅ Benar! Headache = sakit kepala':'❌ Belum tepat!'}
+function q3(el,b){el.style.background=b?'#dcfce7':'#fee2e2';document.getElementById('r3').innerText=b?'✅ Benar! Lina belanja baju!':'❌ Belum tepat!'}
+</script>
+</body>
+</html>
